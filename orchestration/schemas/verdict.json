@@ -1,0 +1,13 @@
+{
+  "_schema": "verdict/v1",
+  "_comment": "验收层 Ollama 判断结果。pass 后流入交付层，fail 则重试或写 stalled。",
+  "task_id": "T-001",
+  "batch_id": "2026-05-26T100000-batch-001",
+  "receipt_summary": "来自 receipt.json 的 summary 字段",
+  "acceptance_criteria": "来自 task-batch.json 的 acceptance_criteria 字段",
+  "verdict": "pass | fail",
+  "reason": "Ollama 评判理由，一句话",
+  "retry_count": 0,
+  "reviewer_model": "gemma4:26b",
+  "reviewed_at": "2026-05-26T12:10:00+08:00"
+}

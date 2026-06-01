@@ -1,0 +1,26 @@
+{
+  "workspace_root": "/path/to/your/workspace",
+  "ai_chatroom_root": "/path/to/your/workspace/ai-chatroom",
+  "brain_bus": "/path/to/your/workspace/ai-chatroom/brain-bus",
+  "receipts_dir": "/path/to/your/workspace/ai-chatroom/brain-bus/ledger/receipts",
+  "analysis_dir": "/path/to/your/workspace/analysis",
+  "knowledge_base_dir": "/path/to/your/workspace/knowledge-base",
+  "ollama_url": "http://127.0.0.1:11434",
+  "verify_model": "gemma4:26b",
+  "route_model": "qwen3:14b",
+  "executor_model_fast": "qwen3:14b",
+  "executor_model_reason": "deepseek-r1:14b",
+  "executor_model_cloud": "codex",
+  "ruflo_memory_namespace": "my-orchestra",
+  "executor_routing": {
+    "low": "qwen3:14b",
+    "medium": "deepseek-r1:14b",
+    "high": "codex",
+    "ops": "qwen3:14b",
+    "architecture": "codex"
+  },
+  "agent_kanban_port": null,
+  "deadlock_threshold_ms": 7200000,
+  "patrol_interval_ms": 1800000,
+  "max_retries": 3
+}

@@ -1,0 +1,13 @@
+{
+  "_schema": "receipt/v1",
+  "_comment": "执行层完成后输出。写入 brain-bus/ledger/receipts/。",
+  "task_id": "T-001",
+  "batch_id": "2026-05-26T100000-batch-001",
+  "executor": "codex-harness | hermes | cron",
+  "completed_at": "2026-05-26T12:00:00+08:00",
+  "output_type": "code | analysis | decision | doc | log",
+  "artifacts": ["/absolute/path/to/output/file.md"],
+  "summary": "一句话描述实际完成了什么",
+  "status": "done | partial | failed",
+  "error": ""
+}

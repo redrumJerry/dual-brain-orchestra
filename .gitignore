@@ -1,0 +1,11 @@
+node_modules/
+orchestration/config.json
+brain-bus/inbox/
+brain-bus/outbox/
+brain-bus/stalled/
+brain-bus/ledger/receipts/
+brain-bus/runtime/
+*.db
+*.log
+.DS_Store
+orchestration/tmp/

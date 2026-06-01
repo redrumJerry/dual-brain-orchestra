@@ -1,0 +1,23 @@
+{
+  "name": "dual-brain-orchestra",
+  "version": "0.1.0",
+  "description": "A dual-brain AI orchestration framework: two AI agents (Codex + Claude) collaborating with cross-validation, safety boundaries, and automated task execution.",
+  "type": "module",
+  "scripts": {
+    "decompose": "node orchestration/scripts/goal-decomposer.mjs",
+    "dispatch": "node orchestration/scripts/task-dispatcher.mjs",
+    "verify": "node orchestration/scripts/verify.mjs",
+    "deliver": "node orchestration/scripts/delivery.mjs",
+    "patrol": "node orchestration/scripts/patrol.mjs",
+    "executor": "node orchestration/scripts/brain-bus-executor.mjs"
+  },
+  "keywords": [
+    "ai", "agent", "orchestration", "codex", "claude", "ollama",
+    "dual-brain", "task-automation", "brain-bus", "llm"
+  ],
+  "author": "redrumJerry",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
